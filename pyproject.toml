@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sparseforge" # e.g., `sparseforge`  
+version = "0.1.0" # e.g., `0.1.0`
+description = "A package to finish the assignment" # e.g., `A package for comparing performance of sparse and dense matrix operations.`
+authors = [
+    { name = "Willem", email = "wildenbergwillem@gmail.com" }
+]
+dependencies = ["numpy", "scipy", "pandas", "matplotlib"]
